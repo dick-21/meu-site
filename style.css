@@ -1,0 +1,99 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body{
+  background: white;
+}
+
+header{
+  background-color: #004aad;
+  color: white ;
+  text-align: center;
+  padding: 20px;
+}
+
+nav{
+    background-color: #0077ff;
+    text-align: center;
+    padding: 10px; 
+} 
+
+nav a{ 
+    color: white;
+    text-decoration: none;
+    margin: 0 15px; 
+    font-weight: bold;
+} nav a:hover{ 
+    color: yellow; 
+}
+
+
+main{
+  display: flex;
+  padding: 20px;
+}
+
+aside{
+  width: 25%;
+  background-color: white;
+  padding: 10px;
+  border-radius: 8px;
+  box-shadow: 0 0 5px rgba(0,0,0,0.1);
+}
+
+aside ul{
+  list-style: none;
+}
+
+aside li{ padding: 8px;
+  border-bottom: 1px solid #ddd;
+  cursor: pointer;
+}
+
+aside li:hover{
+  background-color: #eee; 
+}
+
+section{
+  width: 75%;
+  margin-left: 15px;
+  background-color: white;
+  padding: 15px;
+  border-radius: 8px;
+  box-shadow: 0 0 5px rgba(0,0,0,0.1); 
+}
+
+.produto{
+  border: 1px solid #ccc; 
+  border-radius: 5px;
+  padding: 10px;
+  margin-bottom: 10px;
+  text-align: center;
+}
+
+.produto img{
+  width: 150px;
+  height: 150px;
+  border-radius: 8px;
+}
+
+.produto h3{
+  margin-top: 10px;
+}
+
+.produto p{
+  color:  #0576f8;  
+  font-weight: bold;
+}
+
+footer{
+  background-color: #004aad;
+  color: white;
+  text-align: center;
+  padding: 15px;
+  margin-top: 20px;
+}
